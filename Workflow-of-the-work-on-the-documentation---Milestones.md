@@ -11,3 +11,4 @@ Example:
 * 7.0.3 Describes the next one and so on.
 * 7.0.4 ...
 * 7.1.0 Corresponds to the issues to be edited for the documentation of the release of linuxmuster.net version 7.1
+build up
