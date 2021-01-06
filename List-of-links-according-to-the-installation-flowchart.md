@@ -61,7 +61,13 @@
 
 > Migration with installation from scatch -->
 
-
 # Part 4 of the installation
 
 ![Part 4 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_04_part4.svg)
+
+> Erstkonfiguration --> 
+
+> > mit WEBUI -->
+
+> > an der Konsole -->
+
