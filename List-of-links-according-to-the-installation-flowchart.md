@@ -6,7 +6,7 @@ documentation page --> rst file
 
 ## Part 1 of the installation
 
-![Part 1 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_01_part1.svg)
+![Part 1 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_01.svg)
 
 Vorüberlegungen --> lmn-doc/source/getting-started/prerequisites.rst
 
@@ -28,7 +28,7 @@ Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst
 
 ## Part 2 of the installation
 
-![Part 2 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_02_part2.svg)
+![Part 2 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_02.svg)
 
 Option Festplatten-Vergrößerung dem lmn-VMs --> lmn-doc/source/getting-started/harddisk/index.rst
 
@@ -42,33 +42,33 @@ Option Festplatten-Vergrößerung dem lmn-VMs --> lmn-doc/source/getting-started
 
 ## Part 3 of the installation
 
-![Part 3 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_03_part3.svg)
+![Part 3 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_03.svg)
 
-Option der Anpassung des Netzwerkbereichs --> lmn-doc/source/getting-started/
+Option der Anpassung des Netzwerkbereichs --> lmn-doc/source/getting-started/network/
 
-> ... Für die Migration ... --> lmn-doc/source/getting-started/
+> ... Für die Migration ... --> lmn-doc/source/getting-started/network/
 
-> > PROXMOX --> lmn-doc/source/getting-started/
+> > PROXMOX --> lmn-doc/source/getting-started/network/
 
-> > KVM --> lmn-doc/source/getting-started/
+> > KVM --> lmn-doc/source/getting-started/network/
 
-> > XCP-ng --> lmn-doc/source/getting-started/
+> > XCP-ng --> lmn-doc/source/getting-started/network/
 
-> ... ohne Segmentierung --> lmn-doc/source/getting-started/
+> ... ohne Segmentierung --> lmn-doc/source/getting-started/network/
 
-> > ... mit Segmentierung ... --> lmn-doc/source/getting-started/
+> > ... mit Segmentierung ... --> lmn-doc/source/getting-started/network/
 
-> > PROXMOX --> lmn-doc/source/getting-started/
+> > PROXMOX --> lmn-doc/source/getting-started/network/
 
-> > KVM --> lmn-doc/source/getting-started/
+> > KVM --> lmn-doc/source/getting-started/network/
 
-> > XCP-ng --> lmn-doc/source/getting-started/
+> > XCP-ng --> lmn-doc/source/getting-started/network/
 
 > Migration with installation from scatch --> lmn-doc/source/getting-started/
 
 ## Part 4 of the installation
 
-![Part 4 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_04_part4.svg)
+![Part 4 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_04.svg)
 
 Erstkonfiguration -->  lmn-doc/source/getting-started/
 
