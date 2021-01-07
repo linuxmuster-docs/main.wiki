@@ -1,73 +1,94 @@
-# Part 1 of the installation
+# Description
+
+The way through the installation with the addresses of the link destinations.
+
+documentation page --> rst file
+
+## Part 1 of the installation
 
 ![Part 1 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_01_part1.svg)
 
-> Vorüberlegungen -->  /source/getting-started/
+Vorüberlegungen --> lmn-doc/source/getting-started/prerequisites.rst
 
-> Server-Installation -->
+Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst
 
-> > PROXMOX -->
+> PROXMOX --> lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst
 
-> > > Import der lmn-Proxmox-VMs -->
+> > Import der lmn-Proxmox-VMs --> lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst
 
-> > KVM -->
+> KVM --> lmn-doc/source/getting-started/
 
-> > > Import der lmn-KVM-VMs -->
+> > Import der lmn-KVM-VMs --> lmn-doc/source/getting-started/
 
-> > XCP-ng -->
+> XCP-ng --> lmn-doc/source/getting-started/
 
-> > > Import der lmn-XCP-ng -->
+> > Import der lmn-XCP-ng --> lmn-doc/source/getting-started/
 
-> Install from scratch -->
+> Install from scratch --> lmn-doc/source/getting-started/
 
-# Part 2 of the installation
+## Part 2 of the installation
 
 ![Part 2 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_02_part2.svg)
 
-> Option Festplatten-Vergrößerung dem lmn-VMs -->
+Option Festplatten-Vergrößerung dem lmn-VMs --> lmn-doc/source/getting-started/harddisk/index.rst
 
-> > PROXMOX -->
+> > PROXMOX --> lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst
 
-> > KVM -->
+> > KVM --> lmn-doc/source/getting-started/
 
-> > XCP-ng -->
+> > XCP-ng --> lmn-doc/source/getting-started/
 
-> Nutzung der neuen Größen in den lmn-VMs -->
+> Übernahme der neuen Größen in den lmn-VMs --> lmn-doc/source/getting-started/harddisk/hard-drive-size-vm.rst
 
-# Part 3 of the installation
+## Part 3 of the installation
 
 ![Part 3 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_03_part3.svg)
 
-> Option der Anpassung des Netzwerkbereichs -->
+Option der Anpassung des Netzwerkbereichs --> lmn-doc/source/getting-started/
 
-> > ... Für die Migration ... -->
+> ... Für die Migration ... --> lmn-doc/source/getting-started/
 
-> > > PROXMOX -->
+> > PROXMOX --> lmn-doc/source/getting-started/
 
-> > > KVM -->
+> > KVM --> lmn-doc/source/getting-started/
 
-> > > XCP-ng -->
+> > XCP-ng --> lmn-doc/source/getting-started/
 
-> > ... ohne Segmentierung -->
+> ... ohne Segmentierung --> lmn-doc/source/getting-started/
 
-> > ... mit Segmentierung ... -->
+> > ... mit Segmentierung ... --> lmn-doc/source/getting-started/
 
-> > > PROXMOX -->
+> > PROXMOX --> lmn-doc/source/getting-started/
 
-> > > KVM -->
+> > KVM --> lmn-doc/source/getting-started/
 
-> > > XCP-ng -->
+> > XCP-ng --> lmn-doc/source/getting-started/
 
+> Migration with installation from scatch --> lmn-doc/source/getting-started/
 
-> Migration with installation from scatch -->
-
-# Part 4 of the installation
+## Part 4 of the installation
 
 ![Part 4 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_04_part4.svg)
 
-> Erstkonfiguration --> 
+Erstkonfiguration -->  lmn-doc/source/getting-started/
 
-> > mit WEBUI -->
+> mit WEBUI --> lmn-doc/source/getting-started/
 
-> > an der Konsole -->
+> an der Konsole --> lmn-doc/source/getting-started/
+
+Migration --> lmn-doc/source/getting-started/
+
+Server-Installation-Ende und Überleitung in die Systemadministration
+
+> Benutzer anlegen --> lmn-doc/source/user-management/
+
+> Rechner aufnehmen --> lmn-doc/source/clients/
+
+> Betriebssysteme der Client-Systeme LINBO bereitstellen und verteilen -->
+
+> > LINUX Clients --> lmn-doc/source/clients/
+
+> > WINDOWS Clients --> lmn-doc/source/clients/
+
+Installations Ende
 
