@@ -12,9 +12,9 @@ Vorüberlegungen --> lmn-doc/source/getting-started/prerequisites.rst
 
 Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst
 
-> PROXMOX --> lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst
+PROXMOX --> lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst
 
-> > Import der lmn-Proxmox-VMs --> lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst
+Import der lmn-Proxmox-VMs --> lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst
 
 > KVM --> lmn-doc/source/getting-started/
 
@@ -30,7 +30,7 @@ Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst
 
 ![Part 2 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_02.svg)
 
-Option Festplatten-Vergrößerung dem lmn-VMs --> lmn-doc/source/getting-started/harddisk/index.rst
+> Option Festplatten-Vergrößerung dem lmn-VMs --> lmn-doc/source/getting-started/harddisk/index.rst
 
 > > PROXMOX --> lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst
 
@@ -44,7 +44,7 @@ Option Festplatten-Vergrößerung dem lmn-VMs --> lmn-doc/source/getting-started
 
 ![Part 3 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_03.svg)
 
-Option der Anpassung des Netzwerkbereichs --> lmn-doc/source/getting-started/network/
+> Option der Anpassung des Netzwerkbereichs --> lmn-doc/source/getting-started/network/
 
 > ... Für die Migration ... --> lmn-doc/source/getting-started/network/
 
@@ -74,23 +74,23 @@ PROXMOX-UI move to the internal/green network area. --> lmn-doc/source/getting-s
 
 Erstkonfiguration -->  lmn-doc/source/getting-started/
 
-> mit WEBUI --> lmn-doc/source/getting-started/
+mit WEBUI --> lmn-doc/source/getting-started/
 
 > an der Konsole --> lmn-doc/source/getting-started/
 
-Migration --> lmn-doc/source/getting-started/
+> Migration --> lmn-doc/source/getting-started/
 
 Server-Installation-Ende und Überleitung in die Systemadministration
 
-> Benutzer anlegen --> lmn-doc/source/user-management/
+Benutzer anlegen --> lmn-doc/source/user-management/
 
-> Rechner aufnehmen --> lmn-doc/source/clients/
+Rechner aufnehmen --> lmn-doc/source/clients/
 
-> Betriebssysteme der Client-Systeme LINBO bereitstellen und verteilen -->
+Betriebssysteme der Client-Systeme LINBO bereitstellen und verteilen -->
 
-> > LINUX Clients --> lmn-doc/source/clients/
+LINUX Clients --> lmn-doc/source/clients/
 
-> > WINDOWS Clients --> lmn-doc/source/clients/
+> WINDOWS Clients --> lmn-doc/source/clients/
 
 Installations Ende
 
