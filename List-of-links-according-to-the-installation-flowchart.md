@@ -56,7 +56,7 @@ Option der Anpassung des Netzwerkbereichs --> lmn-doc/source/getting-started/net
 
 > ... ohne Segmentierung --> lmn-doc/source/getting-started/network/
 
-> > ... mit Segmentierung ... --> lmn-doc/source/getting-started/network/
+> ... mit Segmentierung ... --> lmn-doc/source/getting-started/network/
 
 > > PROXMOX --> lmn-doc/source/getting-started/network/
 
@@ -65,6 +65,8 @@ Option der Anpassung des Netzwerkbereichs --> lmn-doc/source/getting-started/net
 > > XCP-ng --> lmn-doc/source/getting-started/network/
 
 > Migration with installation from scatch --> lmn-doc/source/getting-started/
+
+PROXMOX-UI move to the internal/green network area. --> lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new
 
 ## Part 4 of the installation
 
