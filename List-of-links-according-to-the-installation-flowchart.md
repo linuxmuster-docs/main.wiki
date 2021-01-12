@@ -8,13 +8,13 @@ documentation page --> rst file
 
 ![Part 1 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_01.svg)
 
-Vorüberlegungen --> lmn-doc/source/getting-started/prerequisites.rst
+**Vorüberlegungen --> lmn-doc/source/getting-started/prerequisites.rst**
 
-Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst
+**Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst**
 
-PROXMOX --> lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst
+**PROXMOX --> lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst**
 
-Import der lmn-Proxmox-VMs --> lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst
+**Import der lmn-Proxmox-VMs --> lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst**
 
 > KVM --> lmn-doc/source/getting-started/
 
@@ -30,15 +30,15 @@ Import der lmn-Proxmox-VMs --> lmn-doc/source/getting-started/installoptions/ins
 
 ![Part 2 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_02.svg)
 
-> Option Festplatten-Vergrößerung dem lmn-VMs --> lmn-doc/source/getting-started/harddisk/index.rst
+**> Option Festplatten-Vergrößerung dem lmn-VMs --> lmn-doc/source/getting-started/harddisk/index.rst**
 
-> > PROXMOX --> lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst
+**> > PROXMOX --> lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst**
 
 > > KVM --> lmn-doc/source/getting-started/
 
 > > XCP-ng --> lmn-doc/source/getting-started/
 
-> Übernahme der neuen Größen in den lmn-VMs --> lmn-doc/source/getting-started/harddisk/hard-drive-size-vm.rst
+**> Übernahme der neuen Größen in den lmn-VMs --> lmn-doc/source/getting-started/harddisk/hard-drive-size-vm.rst**
 
 ## Part 3 of the installation
 
