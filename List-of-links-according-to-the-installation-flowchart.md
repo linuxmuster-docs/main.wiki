@@ -44,29 +44,26 @@ documentation page --> rst file
 
 ![Part 3 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_03.svg)
 
-> Option der Anpassung des Netzwerkbereichs --> lmn-doc/source/getting-started/network/
+> Option - Anpassung des Netzwerkbereichs ... --> lmn-doc/source/getting-started/network/index.rst
 
-> ... Für die Migration ... --> lmn-doc/source/getting-started/network/
+> ... Für die Migration ... --> lmn-doc/source/getting-started/network/migration/index.rst
 
-> > PROXMOX --> lmn-doc/source/getting-started/network/
+> > PROXMOX --> lmn-doc/source/getting-started/network/migration/proxmox.rst
 
-> > KVM --> lmn-doc/source/getting-started/network/
+> > KVM --> lmn-doc/source/getting-started/network/migration/kvm.rst
 
-> > XCP-ng --> lmn-doc/source/getting-started/network/
+> > XCP-ng --> lmn-doc/source/getting-started/network/migration/xcp-ng.rst
 
-> ... ohne Segmentierung --> lmn-doc/source/getting-started/network/
+> ... ohne Segmentierung ... --> lmn-doc/source/getting-started/network/segmentation/without.rst
+> ... mit Segmentierung ... --> lmn-doc/source/getting-started/network/segmentation/index.rst
 
-> ... mit Segmentierung ... --> lmn-doc/source/getting-started/network/
+> > ... bei PROXMOX --> lmn-doc/source/getting-started/network/segmentation/proxmox.rst
 
-> > PROXMOX --> lmn-doc/source/getting-started/network/
-
-> > KVM --> lmn-doc/source/getting-started/network/
-
-> > XCP-ng --> lmn-doc/source/getting-started/network/
+> > ... bei KVM oder XCP-ng --> lmn-doc/source/getting-started/network/segmentation/kvm_and_xcp-ng.rst
 
 > Migration with installation from scatch --> lmn-doc/source/getting-started/
 
-PROXMOX-UI move to the internal/green network area. --> lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new
+PROXMOX(-UI) move to the internal/green network area. --> lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new
 
 ## Part 4 of the installation
 
