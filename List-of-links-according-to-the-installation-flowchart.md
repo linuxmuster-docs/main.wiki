@@ -55,6 +55,7 @@ documentation page --> rst file
 > > XCP-ng --> lmn-doc/source/getting-started/network/migration/xcp-ng.rst
 
 > ... ohne Segmentierung ... --> lmn-doc/source/getting-started/network/segmentation/without.rst
+
 > ... mit Segmentierung ... --> lmn-doc/source/getting-started/network/segmentation/index.rst
 
 > > ... bei PROXMOX --> lmn-doc/source/getting-started/network/segmentation/proxmox.rst
