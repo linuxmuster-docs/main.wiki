@@ -8,12 +8,11 @@ documentation page => rst file | Document label -> next target
 
 ![Part 1 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_01.svg)
 
-**Vorüberlegungen => lmn-doc/source/getting-started/prerequisites.rst | _-label ->**
+**Vorüberlegungen => lmn-doc/source/getting-started/prerequisites.rst | _prerequisites-label -> next**
 
-**Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst |:wq
- _-label ->**
+**Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst**
 
-**PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _-label ->**
+**PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-on-proxmox-label ->**
 
 **Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _-label ->**
 
