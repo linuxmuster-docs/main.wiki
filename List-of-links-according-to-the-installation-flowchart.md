@@ -2,7 +2,7 @@
 
 The way through the installation with the addresses of the link destinations.
 
-documentation page --> rst file
+documentation page --> rst file | Document label
 
 ## Part 1 of the installation
 
