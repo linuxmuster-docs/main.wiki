@@ -10,17 +10,17 @@ documentation page => rst file | Document label -> next target
 
 **Vorüberlegungen => lmn-doc/source/getting-started/prerequisites.rst | _prerequisites-label -> next**
 
-**Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst**
+**Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label -> splitting**
 
 > -> **PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-on-proxmox-label ->**
 
-> > **Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _-label ->**
+> > **Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _-label**
 
-> KVM => lmn-doc/source/getting-started/ | _-label ->
+> -> KVM => lmn-doc/source/getting-started/ | _-label ->
 
 > > Import der lmn-KVM-VMs => lmn-doc/source/getting-started/ | _-label ->
 
-> XCP-ng => lmn-doc/source/getting-started/ | _-label ->
+> -> XCP-ng => lmn-doc/source/getting-started/ | _-label ->
 
 > > Import der lmn-XCP-ng => lmn-doc/source/getting-started/ | _-label ->
 
