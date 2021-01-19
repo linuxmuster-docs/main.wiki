@@ -12,9 +12,9 @@ documentation page => rst file | Document label -> next target
 
 **Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst**
 
-**PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-on-proxmox-label ->**
+> -> **PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-on-proxmox-label ->**
 
-**Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _-label ->**
+> > **Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _-label ->**
 
 > KVM => lmn-doc/source/getting-started/ | _-label ->
 
