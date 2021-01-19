@@ -12,9 +12,9 @@ documentation page => rst file | Document label -> next target
 
 **Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label -> splitting**
 
-> -> **PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-on-proxmox-label ->**
+> -> **PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-on-proxmox-label**
 
-> > **Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _-label**
+> **Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-on-proxmox-label -> **
 
 > -> KVM => lmn-doc/source/getting-started/ | _-label ->
 
@@ -30,65 +30,69 @@ documentation page => rst file | Document label -> next target
 
 ![Part 2 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_02.svg)
 
-**> Option Festplatten-Vergrößerung dem lmn-VMs => lmn-doc/source/getting-started/harddisk/index.rst | _-label ->**
+**Option Festplatten-Vergrößerung dem lmn-VMs => lmn-doc/source/getting-started/harddisk/index.rst | _harddisk-label -> splitting**
 
-**> > PROXMOX => lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst | _-label ->**
+> > **PROXMOX => lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst | _hard-drive-size-proxmox-label -> _hard-drive-size-vm-label**
 
-> > KVM => lmn-doc/source/getting-started/ | _-label ->
+> > KVM => lmn-doc/source/getting-started/harddisk/hard-drive-size-kvm.rst | _hard-drive-size-kvm-label -> _hard-drive-size-vm-label
 
-> > XCP-ng => lmn-doc/source/getting-started/ | _-label ->
+> > XCP-ng => lmn-doc/source/getting-started/harddisk/hard-drive-size-xcp-ng.rst | _hard-drive-size-kvm-label -> _hard-drive-size-vm-label
 
-**> Übernahme der neuen Größen in den lmn-VMs => lmn-doc/source/getting-started/harddisk/hard-drive-size-vm.rst | _-label ->**
+> **Übernahme der neuen Größen in den lmn-VMs => lmn-doc/source/getting-started/harddisk/hard-drive-size-vm.rst | _hard-drive-size-vm-label -> _customizing-network-label**
 
 ## Part 3 of the installation
 
 ![Part 3 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_03.svg)
 
-> Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _customizing-network-label
+Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _customizing-network-label -> splitting
 
-> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _migration-label
+> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _migration-label -> splitting
 
-> > PROXMOX => lmn-doc/source/getting-started/network/migration/proxmox.rst | _migration-proxmox-label
+> > PROXMOX => lmn-doc/source/getting-started/network/migration/proxmox.rst | _migration-proxmox-label -> _proxmox-ui-protection-label
 
-> > KVM => lmn-doc/source/getting-started/network/migration/kvm.rst | _migration-kvm-label
+> > KVM => lmn-doc/source/getting-started/network/migration/kvm.rst | _migration-kvm-label ->
 
-> > XCP-ng => lmn-doc/source/getting-started/network/migration/xcp-ng.rst | _migrate-xcp-ng-label
+> > XCP-ng => lmn-doc/source/getting-started/network/migration/xcp-ng.rst | _migrate-xcp-ng-label ->
 
-> ... ohne Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/without.rst | _without-segmentation-label
+> ... ohne Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/without.rst | _without-segmentation-label ->
 
-> ... mit Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/index.rst | _segmentation-label
+> ... mit Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/index.rst | _segmentation-label ->
 
-> > ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label
+> > ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label ->
 
-> > ... bei KVM oder XCP-ng => lmn-doc/source/getting-started/network/segmentation/kvm_and_xcp-ng.rst | _segmentation-other-vms-label
+> > ... bei KVM oder XCP-ng => lmn-doc/source/getting-started/network/segmentation/kvm_and_xcp-ng.rst | _segmentation-other-vms-label ->
 
-> Migration with installation from scatch => lmn-doc/source/getting-started/ | _-label ->
+> Migration with installation from scratch => lmn-doc/source/getting-started/ | _-label ->
 
-PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new | _proxmox-ui-protection-label
+PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new | _proxmox-ui-protection-label -> splitting
+
+> zurück zur migration
+
+> Netzwerktest
 
 ## Part 4 of the installation
 
 ![Part 4 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_04.svg)
 
-Erstkonfiguration =>  lmn-doc/source/getting-started/ | _-label ->
+Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> splitting
 
-mit WEBUI => lmn-doc/source/getting-started/ | _-label ->
+> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label ->
 
-> an der Konsole => lmn-doc/source/getting-started/ | _-label ->
+> an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label ->
 
-> Migration => lmn-doc/source/getting-started/ | _-label ->
+> Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label ->
 
 Server-Installation-Ende und Überleitung in die Systemadministration
 
-Benutzer anlegen => lmn-doc/source/user-management/ | _-label ->
+Benutzer anlegen => lmn-doc/source/user-management/add-user-accounts.rst | _-label ->
 
-Rechner aufnehmen => lmn-doc/source/clients/ | _-label ->
+Rechner aufnehmen => lmn-doc/source/clients-management/add-computer.rst | _-label ->
 
 Betriebssysteme der Client-Systeme LINBO bereitstellen und verteilen => | _-label ->
 
-LINUX Clients => lmn-doc/source/clients/ | _-label ->
+LINUX Clients => lmn-doc/source/clients/linux/linuxlient.rst | _-label ->
 
-> WINDOWS Clients => lmn-doc/source/clients/ | _-label ->
+> WINDOWS Clients => lmn-doc/source/clients/windows/windows.rst | _-label ->
 
 Installations Ende
 
