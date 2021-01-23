@@ -12,9 +12,9 @@ documentation page => rst file | Document label -> next target
 
 **Server-Installation --> lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label -> splitting**
 
-> -> **PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-on-proxmox-label**
+> -> **PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label -> _import-lmn-vm-on-proxmox-label**
 
-> **Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-on-proxmox-label -> **
+> **Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> _hard-drive-size-proxmox-label**
 
 > -> KVM => lmn-doc/source/getting-started/ | _-label ->
 
