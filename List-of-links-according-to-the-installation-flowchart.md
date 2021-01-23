@@ -10,11 +10,11 @@ documentation page => rst file | Document label -> next target
 
 **Vorüberlegungen => lmn-doc/source/getting-started/prerequisites.rst | _prerequisites-label -> next**
 
-** -> Server-Installation => lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label --> splitting**
+**-> Server-Installation => lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label --> splitting**
 
-** --> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label ---> next**
+**--> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label ---> next**
 
-** ---> Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> _harddisk-label**
+**---> Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> _harddisk-label**
 
 > -> KVM => lmn-doc/source/getting-started/ | _-label ->
 
