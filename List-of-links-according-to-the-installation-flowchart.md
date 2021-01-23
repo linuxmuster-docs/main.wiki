@@ -16,13 +16,13 @@ documentation page => rst file | Document label -> next target
 
 **---> Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> _harddisk-label**
 
-> -> KVM => lmn-doc/source/getting-started/ | _-label ->
+> --> KVM => lmn-doc/source/getting-started/ | _-label ---> next
 
-> > Import der lmn-KVM-VMs => lmn-doc/source/getting-started/ | _-label ->
+> ---> Import der lmn-KVM-VMs => lmn-doc/source/getting-started/ | _-label -> _harddisk-label
 
-> -> XCP-ng => lmn-doc/source/getting-started/ | _-label ->
+> --> XCP-ng => lmn-doc/source/getting-started/ | _-label ---> next
 
-> > Import der lmn-XCP-ng => lmn-doc/source/getting-started/ | _-label ->
+> > Import der lmn-XCP-ng => lmn-doc/source/getting-started/ | _-label -> _harddisk-label
 
 > Install from scratch => lmn-doc/source/getting-started/ | _-label ->
 
