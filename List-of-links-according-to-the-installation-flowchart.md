@@ -44,7 +44,7 @@ documentation page => rst file | Document label -> next target
 
 ![Part 3 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_03.svg)
 
-Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _customizing-network-label -> splitting
+Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _network-label -> splitting
 
 > ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _migration-label -> splitting
 
