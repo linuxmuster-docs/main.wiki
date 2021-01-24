@@ -55,6 +55,7 @@ Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/ne
 > > XCP-ng => lmn-doc/source/getting-started/network/migration/xcp-ng.rst | _migrate-xcp-ng-label ->
 
 > ... mit Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/index.rst | _segmentation-label ->
+
 > ... ohne Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/without.rst | _without-segmentation-label ->
 
 > > ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label ->
