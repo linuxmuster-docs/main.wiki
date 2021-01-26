@@ -68,7 +68,7 @@ PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-
 
 > zurück zur migration
 
-> Netzwerktest
+> Netzwerktest => lmn-doc/source/getting-started/network/network-test.rst | _network-test-label -> next 
 
 ## Part 4 of the installation
 
