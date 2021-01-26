@@ -46,7 +46,7 @@ documentation page => rst file | Document label -> next target
 
 Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _network-label -> splitting
 
-> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _migration-label -> splitting
+> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _network4migration-label -> splitting
 
 > > PROXMOX => lmn-doc/source/getting-started/network/migration/proxmox.rst | _migration-proxmox-label -> _proxmox-ui-protection-label
 
