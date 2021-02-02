@@ -44,11 +44,11 @@ documentation page => rst file | Document label -> next target
 
 ![Part 3 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_03.svg)
 
-Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _network-label -> splitting
+**Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _network-label -> splitting**
 
-> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _network4migration-label -> splitting
+**> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _network4migration-label -> splitting**
 
-> > PROXMOX => lmn-doc/source/getting-started/network/migration/proxmox.rst | _migration-proxmox-label -> _proxmox-ui-protection-label
+**> > PROXMOX => lmn-doc/source/getting-started/network/migration/proxmox.rst | _migration-proxmox-label -> _proxmox-ui-protection-label**
 
 > > KVM => lmn-doc/source/getting-started/network/migration/kvm.rst | _migration-kvm-label ->
 
@@ -64,17 +64,17 @@ Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/ne
 
 > Migration with installation from scratch => lmn-doc/source/getting-started/ | _-label ->
 
-PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new | _proxmox-ui-protection-label -> splitting
+**PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new | _proxmox-ui-protection-label -> splitting**
 
 > zurück zur migration
 
-> Netzwerktest => lmn-doc/source/getting-started/network/network-test.rst | _network-test-label -> next 
+**> Netzwerktest => lmn-doc/source/getting-started/network/network-test.rst | _network-test-label -> next**
 
 ## Part 4 of the installation
 
 ![Part 4 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_04.svg)
 
-Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> splitting
+**Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> splitting**
 
 > mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label ->
 
