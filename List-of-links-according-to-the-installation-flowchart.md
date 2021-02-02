@@ -74,9 +74,9 @@ documentation page => rst file | Document label -> next target
 
 ![Part 4 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_04.svg)
 
-**Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> splitting**
+Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> splitting
 
-> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label ->
+*-> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label ->
 
 > an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label ->
 
