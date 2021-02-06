@@ -12,19 +12,19 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **-> Server-Installation => lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label --> splitting ([1] follow_me2proxmox, [2] follow_me2xcp-ng, [3] follow_me2kvm and [4] follow_me2scratch)**
 
-**[1]--> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label ---> next**
+**[1] --> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label ---> next**
 
 **---> Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> _harddisk-label**
 
-> [2]--> XCP-ng => lmn-doc/source/getting-started/installoptions/install-on-xcp-ng/index.rst | _install-xcp-ng-label ---> next
+> [2] --> XCP-ng => lmn-doc/source/getting-started/installoptions/install-on-xcp-ng/index.rst | _install-xcp-ng-label ---> next
 
 > > Import der lmn-XCP-ng-VMs => lmn-doc/source/getting-started/import-vms.rst | _import-lmn-vm-in-xcp-ng-label -> _harddisk-label
 
-> [3]--> KVM => lmn-doc/source/getting-started/installoptions/install-on-kvm/index.rst | _install-kvm-label ---> next
+> [3] --> KVM => lmn-doc/source/getting-started/installoptions/install-on-kvm/index.rst | _install-kvm-label ---> next
 
 > ---> Import der lmn-KVM-VMs => lmn-doc/source/getting-started/installoptions/install-on-kvm/import-vms.rst | _import-lmn-vm-in-kvm-label -> _harddisk-label
 
-> [4]--> Install from scratch => lmn-doc/source/getting-started/installoptions/install-on scratch/index.rst | _install-from-scratch-label ->
+> [4] --> Install from scratch => lmn-doc/source/getting-started/installoptions/install-on scratch/index.rst | _install-from-scratch-label ->
 
 ## Part 2 of the installation
 
