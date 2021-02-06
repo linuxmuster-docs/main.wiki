@@ -10,7 +10,7 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **Vorüberlegungen => lmn-doc/source/getting-started/prerequisites.rst | _prerequisites-label -> next**
 
-**-> Server-Installation => lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label --> splitting ([1]follow_me2proxmox, [2]follow_me2xcp-ng, [3]follow_me2kvm and [4]follow_me2scratch)**
+**-> Server-Installation => lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label --> splitting ([1] follow_me2proxmox, [2] follow_me2xcp-ng, [3] follow_me2kvm and [4] follow_me2scratch)**
 
 **[1]--> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label ---> next**
 
