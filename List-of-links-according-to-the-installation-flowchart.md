@@ -2,7 +2,7 @@
 
 The way through the installation with the addresses of the link destinations.
 
-documentation page => rst file | Document label -> next target
+documentation page => rst file | Document label -> next target (follow_me2... in guided-inst.subst)
 
 ## Part 1 of the installation
 
@@ -10,7 +10,7 @@ documentation page => rst file | Document label -> next target
 
 **Vorüberlegungen => lmn-doc/source/getting-started/prerequisites.rst | _prerequisites-label -> next**
 
-**-> Server-Installation => lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label --> splitting**
+**-> Server-Installation => lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label --> splitting (follow_me2proxmox, follow_me2xcp-ng, follow_me2kvm and follow_me2scratch)**
 
 **--> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label ---> next**
 
