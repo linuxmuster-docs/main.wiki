@@ -83,9 +83,9 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 {26} Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label -> Ende
 
-{27} Benutzer anlegen => lmn-doc/source/user-management/add-user-accounts.rst | _-label -> ({28} follow_me2add-clients)
+**{27} Benutzer anlegen => lmn-doc/source/user-management/add-user-accounts.rst | _-label -> ({28} follow_me2add-clients)**
 
-{28} Rechner aufnehmen => lmn-doc/source/clients-management/add-computer.rst | _-label -> ({29} follow_me2linux-clients)
+**{28} Rechner aufnehmen => lmn-doc/source/clients-management/add-computer.rst | _-label -> next({29} follow_me2linux-clients)**
 
 Betriebssysteme der Client-Systeme LINBO bereitstellen und verteilen => | _-label ->
 
