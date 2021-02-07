@@ -44,13 +44,13 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 ![Part 3 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_03.svg)
 
-**{10[a|b]} Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _network-label -> splitting ({11} follow_me2proxmox-ui-protection, {12} follow_me2-migration, {16} follow_me2network-with-segmentation, {17} follow_me2network-without-segmentation)**
+**{10[a|b]} Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _network-label -> splitting ({11a} follow_me2proxmox-ui-protection, {12} follow_me2-migration, {16} follow_me2network-with-segmentation, {17} follow_me2network-without-segmentation)**
 
-**{11} -> PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new | _proxmox-ui-protection-label -> splitting**
+**{11[a|b]} -> PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new | _proxmox-ui-protection-label -> splitting Netzwerktest|Migration**
 
-**{12} -> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _network4migration-label -> splitting ({13} follow_me2migration-proxmox, {14} follow_me2migration-kvm, {15} follow_me2migration-xcp-ng, {} follow_me2, **
+**{12} -> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _network4migration-label -> splitting ({13} follow_me2migration-proxmox, {14} follow_me2migration-kvm, {15} follow_me2migration-xcp-ng)**
 
-**{13} --> PROXMOX => lmn-doc/source/getting-started/network/migration/proxmox.rst | _migration-proxmox-label -> _proxmox-ui-protection-label**
+**{13} --> PROXMOX => lmn-doc/source/getting-started/network/migration/proxmox.rst | _migration-proxmox-label -> ({11b} follow_me2proxmox-ui-protection)**
 
 > {14} --> KVM => lmn-doc/source/getting-started/network/migration/kvm.rst | _migration-kvm-label ->
 
@@ -58,7 +58,7 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 > {16} ... mit Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/index.rst | _segmentation-label ->
 
-> > {17} ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label ->
+> > {17} ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label -> 
 
 > > {18} ... bei KVM oder XCP-ng => lmn-doc/source/getting-started/network/segmentation/kvm_and_xcp-ng.rst | _segmentation-other-vms-label ->
 
@@ -69,7 +69,7 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 > zurück zur migration
 
-**-> Netzwerktest => lmn-doc/source/getting-started/network/network-test.rst | _network-test-label -> next**
+** {22} -> Netzwerktest => lmn-doc/source/getting-started/network/network-test.rst | _network-test-label -> next**
 
 ## Part 4 of the installation
 
