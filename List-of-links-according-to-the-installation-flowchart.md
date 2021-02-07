@@ -58,13 +58,14 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 > {16} ... mit Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/index.rst | _segmentation-label ->
 
-> {17} ... ohne Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/without.rst | _without-segmentation-label ->
+> > {17} ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label ->
 
-> > ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label ->
+> > {18} ... bei KVM oder XCP-ng => lmn-doc/source/getting-started/network/segmentation/kvm_and_xcp-ng.rst | _segmentation-other-vms-label ->
 
-> > ... bei KVM oder XCP-ng => lmn-doc/source/getting-started/network/segmentation/kvm_and_xcp-ng.rst | _segmentation-other-vms-label ->
+> {19} Migration with installation from scratch => lmn-doc/source/getting-started/ | _-label ->
 
-> Migration with installation from scratch => lmn-doc/source/getting-started/ | _-label ->
+> {20} ... ohne Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/without.rst | _without-segmentation-label ->
+
 
 > zurück zur migration
 
