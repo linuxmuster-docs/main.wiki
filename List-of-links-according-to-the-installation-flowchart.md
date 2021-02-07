@@ -75,11 +75,11 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 ![Part 4 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_04.svg)
 
-{23} Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> splitting
+**{23} Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> ({24} ,{25})**
 
-*{24} -> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label ->
+**{24} -> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label ->
 
->{25} an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label ->
+**{25} an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label ->
 
 >{26} Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label ->
 
