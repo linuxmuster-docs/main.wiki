@@ -46,7 +46,7 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **{10[a|b]} Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _network-label -> splitting ({11a} follow_me2proxmox-ui-protection, {12} follow_me2-migration, {16} follow_me2network-with-segmentation, {17} follow_me2network-without-segmentation)**
 
-**{11[a|b]} -> PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new | _proxmox-ui-protection-label -> splitting Netzwerktest|Migration**
+**{11[a|b]} -> PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new | _proxmox-ui-protection-label -> splitting ({22} follow_me2network-test, {26b} follow_me2migration_b)**
 
 **{12} -> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _network4migration-label -> splitting ({13} follow_me2migration-proxmox, {14} follow_me2migration-kvm, {15} follow_me2migration-xcp-ng)**
 
