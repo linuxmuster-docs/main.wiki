@@ -34,11 +34,11 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **{6} --> PROXMOX => lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst | _hard-drive-size-proxmox-label -> ({9} follow_me2vm-hd)**
 
-{7} --> KVM => lmn-doc/source/getting-started/harddisk/hard-drive-size-kvm.rst | _hard-drive-size-kvm-label -> _hard-drive-size-vm-label
+{7} --> KVM => lmn-doc/source/getting-started/harddisk/hard-drive-size-kvm.rst | _hard-drive-size-kvm-label -> ({9} follow_me2vm-hd)
 
-{8} --> XCP-ng => lmn-doc/source/getting-started/harddisk/hard-drive-size-xcp-ng.rst | _hard-drive-size-kvm-label -> _hard-drive-size-vm-label
+{8} --> XCP-ng => lmn-doc/source/getting-started/harddisk/hard-drive-size-xcp-ng.rst | _hard-drive-size-kvm-label -> ({9} follow_me2vm-hd)
 
-**{9} -> Übernahme der neuen Größen in den lmn-VMs => lmn-doc/source/getting-started/harddisk/hard-drive-size-vm.rst | _hard-drive-size-vm-label -> _customizing-network-label**
+**{9} -> Übernahme der neuen Größen in den lmn-VMs => lmn-doc/source/getting-started/harddisk/hard-drive-size-vm.rst | _hard-drive-size-vm-label -> ({10a} follow_me2vm-hd)**
 
 ## Part 3 of the installation
 
