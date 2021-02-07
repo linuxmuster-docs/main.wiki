@@ -75,23 +75,23 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 ![Part 4 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_04.svg)
 
-Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> splitting
+{23} Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> splitting
 
-*-> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label ->
+*{24} -> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label ->
 
-> an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label ->
+>{25} an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label ->
 
-> Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label ->
+>{26} Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label ->
 
 Server-Installation-Ende und Überleitung in die Systemadministration
 
-Benutzer anlegen => lmn-doc/source/user-management/add-user-accounts.rst | _-label ->
+{27} Benutzer anlegen => lmn-doc/source/user-management/add-user-accounts.rst | _-label ->
 
-Rechner aufnehmen => lmn-doc/source/clients-management/add-computer.rst | _-label ->
+{28} Rechner aufnehmen => lmn-doc/source/clients-management/add-computer.rst | _-label ->
 
 Betriebssysteme der Client-Systeme LINBO bereitstellen und verteilen => | _-label ->
 
-LINUX Clients => lmn-doc/source/clients/linux/linuxlient.rst | _-label ->
+{29} LINUX Clients => lmn-doc/source/clients/linux/linuxlient.rst | _-label ->
 
 > WINDOWS Clients => lmn-doc/source/clients/windows/windows.rst | _-label ->
 
