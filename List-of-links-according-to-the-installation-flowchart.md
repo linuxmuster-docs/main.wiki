@@ -75,7 +75,7 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 ![Part 4 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_04.svg)
 
-**{23} Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> ({24} ,{25})**
+**{23} Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> ({24} follow_me2setup-with-web-ui,{25} follow_me2setup-on-server-konsole)**
 
 **{24} -> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label ->
 
