@@ -14,25 +14,25 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **[1] --> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label ---> next**
 
-**---> Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> _harddisk-label**
+**---> Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> ([5] follow_me2hd-resize)**
 
 > [2] --> XCP-ng => lmn-doc/source/getting-started/installoptions/install-on-xcp-ng/index.rst | _install-xcp-ng-label ---> next
 
-> > Import der lmn-XCP-ng-VMs => lmn-doc/source/getting-started/import-vms.rst | _import-lmn-vm-in-xcp-ng-label -> _harddisk-label
+> > Import der lmn-XCP-ng-VMs => lmn-doc/source/getting-started/import-vms.rst | _import-lmn-vm-in-xcp-ng-label -> ([5] follow_me2hd-resize)
 
 > [3] --> KVM => lmn-doc/source/getting-started/installoptions/install-on-kvm/index.rst | _install-kvm-label ---> next
 
-> ---> Import der lmn-KVM-VMs => lmn-doc/source/getting-started/installoptions/install-on-kvm/import-vms.rst | _import-lmn-vm-in-kvm-label -> _harddisk-label
+> ---> Import der lmn-KVM-VMs => lmn-doc/source/getting-started/installoptions/install-on-kvm/import-vms.rst | _import-lmn-vm-in-kvm-label -> ([5] follow_me2hd-resize)
 
-> [4] --> Install from scratch => lmn-doc/source/getting-started/installoptions/install-on scratch/index.rst | _install-from-scratch-label ->
+> [4] --> Install from scratch => lmn-doc/source/getting-started/installoptions/install-on scratch/index.rst | _install-from-scratch-label -> ???
 
 ## Part 2 of the installation
 
 ![Part 2 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_02.svg)
 
-**[5] Option Festplatten-Vergrößerung dem lmn-VMs => lmn-doc/source/getting-started/harddisk/index.rst | _harddisk-label --> splitting**
+**[5] Option Festplatten-Vergrößerung dem lmn-VMs => lmn-doc/source/getting-started/harddisk/index.rst | _harddisk-label --> splitting ([6] follow_me2proxmox-hd, [7] follow_me2kvm-hd, [8] follow_me2xcp-ng-hd)**
 
-**[6] --> PROXMOX => lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst | _hard-drive-size-proxmox-label -> _hard-drive-size-vm-label**
+**[6] --> PROXMOX => lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst | _hard-drive-size-proxmox-label -> ({9} follow_me2vm-hd)**
 
 [7] --> KVM => lmn-doc/source/getting-started/harddisk/hard-drive-size-kvm.rst | _hard-drive-size-kvm-label -> _hard-drive-size-vm-label
 
