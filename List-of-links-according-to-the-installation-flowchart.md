@@ -69,7 +69,7 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 > zurück zur migration
 
-** {22} -> Netzwerktest => lmn-doc/source/getting-started/network/network-test.rst | _network-test-label -> next**
+**{22} -> Netzwerktest => lmn-doc/source/getting-started/network/network-test.rst | _network-test-label -> next**
 
 ## Part 4 of the installation
 
