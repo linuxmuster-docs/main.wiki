@@ -77,17 +77,15 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **{23} Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> ({24} follow_me2setup-with-web-ui,{25} follow_me2setup-on-server-konsole)**
 
-**{24} -> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label ->
+**{24} -> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label -> ({27} follow_me2user-creation)
 
-**{25} an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label ->
+**{25} an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label -> ({27} follow_me2user-creation)
 
->{26} Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label ->
+{26} Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label -> Ende
 
-Server-Installation-Ende und Überleitung in die Systemadministration
+{27} Benutzer anlegen => lmn-doc/source/user-management/add-user-accounts.rst | _-label -> ({28} follow_me2add-clients)
 
-{27} Benutzer anlegen => lmn-doc/source/user-management/add-user-accounts.rst | _-label ->
-
-{28} Rechner aufnehmen => lmn-doc/source/clients-management/add-computer.rst | _-label ->
+{28} Rechner aufnehmen => lmn-doc/source/clients-management/add-computer.rst | _-label -> ({29} follow_me2linux-clients)
 
 Betriebssysteme der Client-Systeme LINBO bereitstellen und verteilen => | _-label ->
 
