@@ -12,59 +12,59 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **-> Server-Installation => lmn-doc/source/getting-started/installoptions/index.rst | _getting-started-label --> splitting ([1] follow_me2proxmox, [2] follow_me2xcp-ng, [3] follow_me2kvm and [4] follow_me2scratch)**
 
-**[1] --> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label ---> next**
+**{1} --> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label ---> next**
 
-**---> Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> ([5] follow_me2hd-resize)**
+**---> Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> ({5} follow_me2hd-resize)**
 
-> [2] --> XCP-ng => lmn-doc/source/getting-started/installoptions/install-on-xcp-ng/index.rst | _install-xcp-ng-label ---> next
+> {2} --> XCP-ng => lmn-doc/source/getting-started/installoptions/install-on-xcp-ng/index.rst | _install-xcp-ng-label ---> next
 
-> > Import der lmn-XCP-ng-VMs => lmn-doc/source/getting-started/import-vms.rst | _import-lmn-vm-in-xcp-ng-label -> ([5] follow_me2hd-resize)
+> > Import der lmn-XCP-ng-VMs => lmn-doc/source/getting-started/import-vms.rst | _import-lmn-vm-in-xcp-ng-label -> ({5} follow_me2hd-resize)
 
-> [3] --> KVM => lmn-doc/source/getting-started/installoptions/install-on-kvm/index.rst | _install-kvm-label ---> next
+> {3} --> KVM => lmn-doc/source/getting-started/installoptions/install-on-kvm/index.rst | _install-kvm-label ---> next
 
-> ---> Import der lmn-KVM-VMs => lmn-doc/source/getting-started/installoptions/install-on-kvm/import-vms.rst | _import-lmn-vm-in-kvm-label -> ([5] follow_me2hd-resize)
+> ---> Import der lmn-KVM-VMs => lmn-doc/source/getting-started/installoptions/install-on-kvm/import-vms.rst | _import-lmn-vm-in-kvm-label -> ({5} follow_me2hd-resize)
 
-> [4] --> Install from scratch => lmn-doc/source/getting-started/installoptions/install-on scratch/index.rst | _install-from-scratch-label -> ???
+> {4} --> Install from scratch => lmn-doc/source/getting-started/installoptions/install-on scratch/index.rst | _install-from-scratch-label -> ???
 
 ## Part 2 of the installation
 
 ![Part 2 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_02.svg)
 
-**[5] Option Festplatten-Vergrößerung dem lmn-VMs => lmn-doc/source/getting-started/harddisk/index.rst | _harddisk-label --> splitting ([6] follow_me2proxmox-hd, [7] follow_me2kvm-hd, [8] follow_me2xcp-ng-hd)**
+**{5} Option Festplatten-Vergrößerung dem lmn-VMs => lmn-doc/source/getting-started/harddisk/index.rst | _harddisk-label --> splitting ({6} follow_me2proxmox-hd, {7} follow_me2kvm-hd, {8} follow_me2xcp-ng-hd)**
 
-**[6] --> PROXMOX => lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst | _hard-drive-size-proxmox-label -> ({9} follow_me2vm-hd)**
+**{6} --> PROXMOX => lmn-doc/source/getting-started/harddisk/hard-drive-size-proxmox.rst | _hard-drive-size-proxmox-label -> ({9} follow_me2vm-hd)**
 
-[7] --> KVM => lmn-doc/source/getting-started/harddisk/hard-drive-size-kvm.rst | _hard-drive-size-kvm-label -> _hard-drive-size-vm-label
+{7} --> KVM => lmn-doc/source/getting-started/harddisk/hard-drive-size-kvm.rst | _hard-drive-size-kvm-label -> _hard-drive-size-vm-label
 
-[8] --> XCP-ng => lmn-doc/source/getting-started/harddisk/hard-drive-size-xcp-ng.rst | _hard-drive-size-kvm-label -> _hard-drive-size-vm-label
+{8} --> XCP-ng => lmn-doc/source/getting-started/harddisk/hard-drive-size-xcp-ng.rst | _hard-drive-size-kvm-label -> _hard-drive-size-vm-label
 
-**[9] -> Übernahme der neuen Größen in den lmn-VMs => lmn-doc/source/getting-started/harddisk/hard-drive-size-vm.rst | _hard-drive-size-vm-label -> _customizing-network-label**
+**{9} -> Übernahme der neuen Größen in den lmn-VMs => lmn-doc/source/getting-started/harddisk/hard-drive-size-vm.rst | _hard-drive-size-vm-label -> _customizing-network-label**
 
 ## Part 3 of the installation
 
 ![Part 3 of the flowchart](https://docs.linuxmuster.net/de/latest/_images/overview-installation-process_part_03.svg)
 
-**Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _network-label -> splitting**
+**{10[a|b]} Option - Anpassung des Netzwerkbereichs ... => lmn-doc/source/getting-started/network/index.rst | _network-label -> splitting ({11} follow_me2proxmox-ui-protection, {12} follow_me2-migration, {16} follow_me2network-with-segmentation, {17} follow_me2network-without-segmentation)**
 
-**-> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _network4migration-label -> splitting**
+**{11} -> PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new | _proxmox-ui-protection-label -> splitting**
 
-**--> PROXMOX => lmn-doc/source/getting-started/network/migration/proxmox.rst | _migration-proxmox-label -> _proxmox-ui-protection-label**
+**{12} -> ... Für die Migration ... => lmn-doc/source/getting-started/network/migration/index.rst | _network4migration-label -> splitting ({13} follow_me2migration-proxmox, {14} follow_me2migration-kvm, {15} follow_me2migration-xcp-ng, {} follow_me2, **
 
-> > KVM => lmn-doc/source/getting-started/network/migration/kvm.rst | _migration-kvm-label ->
+**{13} --> PROXMOX => lmn-doc/source/getting-started/network/migration/proxmox.rst | _migration-proxmox-label -> _proxmox-ui-protection-label**
 
-> > XCP-ng => lmn-doc/source/getting-started/network/migration/xcp-ng.rst | _migrate-xcp-ng-label ->
+> {14} --> KVM => lmn-doc/source/getting-started/network/migration/kvm.rst | _migration-kvm-label ->
 
-> ... mit Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/index.rst | _segmentation-label ->
+> {15} --> XCP-ng => lmn-doc/source/getting-started/network/migration/xcp-ng.rst | _migrate-xcp-ng-label ->
 
-> ... ohne Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/without.rst | _without-segmentation-label ->
+> {16} ... mit Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/index.rst | _segmentation-label ->
+
+> {17} ... ohne Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/without.rst | _without-segmentation-label ->
 
 > > ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label ->
 
 > > ... bei KVM oder XCP-ng => lmn-doc/source/getting-started/network/segmentation/kvm_and_xcp-ng.rst | _segmentation-other-vms-label ->
 
 > Migration with installation from scratch => lmn-doc/source/getting-started/ | _-label ->
-
-**-> PROXMOX(-UI) move to the internal/green network area. => lmn-doc/source/getting-started/network/proxmox-ui-protection.rst_new | _proxmox-ui-protection-label -> splitting**
 
 > zurück zur migration
 
