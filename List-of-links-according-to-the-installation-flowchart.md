@@ -16,9 +16,9 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **---> Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> splitting ({5} follow_me2hd-resize, {10a} follow_me2network_a)**
 
-> {2} --> XCP-ng => lmn-doc/source/getting-started/installoptions/install-on-xcp-ng/index.rst | _install-xcp-ng-label ---> next
+**{2} --> XCP-ng => lmn-doc/source/getting-started/installoptions/install-on-xcp-ng/index.rst | _install-xcp-ng-label ---> next**
 
-> > Import der lmn-XCP-ng-VMs => lmn-doc/source/getting-started/import-vms.rst | _import-lmn-vm-in-xcp-ng-label -> splitting ({5} follow_me2hd-resize, {10a} follow_me2network_a)
+**---> Import der lmn-XCP-ng-VMs => lmn-doc/source/getting-started/import-vms.rst | _import-lmn-vm-in-xcp-ng-label -> splitting ({5} follow_me2hd-resize, {10a} follow_me2network_a)**
 
 > {3} --> KVM => lmn-doc/source/getting-started/installoptions/install-on-kvm/index.rst | _install-kvm-label ---> next
 
