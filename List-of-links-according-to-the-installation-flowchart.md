@@ -56,9 +56,9 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **{15} --> XCP-ng => lmn-doc/source/getting-started/network/migration/xcp-ng.rst | _migrate-xcp-ng-label -> ({26} follow_me2do-migration)**
 
-**{16} --> ... mit Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/index.rst | _segmentation-label -> splitting ({18} follow_me2net-config-proxmox, {19} follow_me2net-config-kvm-xcp-ng)
+**{16} --> ... mit Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/index.rst | _segmentation-label -> splitting ({18} follow_me2net-config-proxmox, {19} follow_me2net-config-kvm-xcp-ng)**
 
-**{17} --> ... ohne Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/without.rst | _without-segmentation-label ->  splitting ({18} follow_me2net-config-proxmox, {19} follow_me2net-config-kvm-xcp-ng)
+**{17} --> ... ohne Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/without.rst | _without-segmentation-label ->  splitting ({18} follow_me2net-config-proxmox, {19} follow_me2net-config-kvm-xcp-ng)**
 
 **{18} ---> ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label -> ({11b} follow_me2proxmox-ui-protection)**
 
