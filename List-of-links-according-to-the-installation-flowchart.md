@@ -74,11 +74,11 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **{23} Erstkonfiguration =>  lmn-doc/source/getting-started/setup/index.rst | _setup-label -> ({24} follow_me2setup-with-web-ui,{25} follow_me2setup-on-server-konsole)**
 
-**{24} -> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label -> ({27} follow_me2user-creation)
+**{24} -> mit WEBUI => lmn-doc/source/getting-started/setup/with-web-ui.rst | _setup-with-web-ui-label -> ({27} follow_me2user-creation)**
 
-**{25} an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label -> ({27} follow_me2user-creation)
+**{25} an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label -> ({27} follow_me2user-creation)**
 
-**{26} Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label -> Ende
+**{26} Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label -> ({31} follow_me2finish-install)**
 
 **{27} Benutzer anlegen => lmn-doc/source/user-management/add-user-accounts.rst | _-label -> ({28} follow_me2add-clients)**
 
@@ -86,9 +86,10 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 Betriebssysteme der Client-Systeme LINBO bereitstellen und verteilen => | _-label ->
 
-{29} LINUX Clients => lmn-doc/source/clients/linux/linuxlient.rst | _-label ->
+{29} LINUX Clients => lmn-doc/source/clients/linux/linuxlient.rst | _-label -> ({31} follow_me2finish-install)**
 
-> WINDOWS Clients => lmn-doc/source/clients/windows/windows.rst | _-label ->
+> WINDOWS Clients => lmn-doc/source/clients/windows/windows.rst | _-label -> ({31} follow_me2finish-install)
 
-Installations Ende
+**{31} Installations Ende => lmn-doc/source/getting-started/finish-install.rst |**
+
 
