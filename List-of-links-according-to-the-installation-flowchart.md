@@ -52,24 +52,19 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **{13} --> PROXMOX => lmn-doc/source/getting-started/network/migration/proxmox.rst | _migration-proxmox-label -> ({11b} follow_me2proxmox-ui-protection)**
 
-> {14} --> KVM => lmn-doc/source/getting-started/network/migration/kvm.rst | _migration-kvm-label ->
+**{14} --> KVM => lmn-doc/source/getting-started/network/migration/kvm.rst | _migration-kvm-label -> ({26} follow_me2do-migration)**
 
-> {15} --> XCP-ng => lmn-doc/source/getting-started/network/migration/xcp-ng.rst | _migrate-xcp-ng-label ->
+**{15} --> XCP-ng => lmn-doc/source/getting-started/network/migration/xcp-ng.rst | _migrate-xcp-ng-label -> ({26} follow_me2do-migration)**
 
 **{16} --> ... mit Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/index.rst | _segmentation-label -> splitting ({18} follow_me2net-config-proxmox, {19} follow_me2net-config-kvm-xcp-ng)
 
 **{17} --> ... ohne Segmentierung ... => lmn-doc/source/getting-started/network/segmentation/without.rst | _without-segmentation-label ->  splitting ({18} follow_me2net-config-proxmox, {19} follow_me2net-config-kvm-xcp-ng)
 
-> > {18} ---> ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label -> ({11b} follow_me2proxmox-ui-protection)
+**{18} ---> ... bei PROXMOX => lmn-doc/source/getting-started/network/segmentation/proxmox.rst | _segmentation-proxmox-label -> ({11b} follow_me2proxmox-ui-protection)**
 
-> > {19} ---> ... bei KVM oder XCP-ng => lmn-doc/source/getting-started/network/segmentation/kvm_and_xcp-ng.rst | _segmentation-other-vms-label -> ({22b} follow_me2network-test_b)
+**{19} ---> ... bei KVM oder XCP-ng => lmn-doc/source/getting-started/network/segmentation/kvm_and_xcp-ng.rst | _segmentation-other-vms-label -> ({22b} follow_me2network-test_b)**
 
-> {20} Migration with installation from scratch => lmn-doc/source/getting-started/ | _-label ->
-
-
-
-
-> zurück zur migration
+> {20} Migration with installation from scratch => lmn-doc/source/getting-started/ | _-label ->  ({26} follow_me2do-migration)
 
 **{22[a|b]} -> Netzwerktest => lmn-doc/source/getting-started/network/network-test.rst | _network-test-label -> next**
 
@@ -83,7 +78,7 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **{25} an der Konsole => lmn-doc/source/getting-started/setup/at-server-konsole.rst | _setup-on-server-konsole-label -> ({27} follow_me2user-creation)
 
-{26} Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label -> Ende
+**{26} Migration => lmn-doc/source/getting-started/migration/index.rst | _migration-label -> Ende
 
 **{27} Benutzer anlegen => lmn-doc/source/user-management/add-user-accounts.rst | _-label -> ({28} follow_me2add-clients)**
 
