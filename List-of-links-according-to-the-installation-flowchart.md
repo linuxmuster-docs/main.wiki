@@ -88,7 +88,7 @@ Betriebssysteme der Client-Systeme LINBO bereitstellen und verteilen => | _-labe
 
 **{29} LINUX Clients => lmn-doc/source/clients/linux/linuxlient.rst | _-label -> ({31} follow_me2finish-install)**
 
-**{30} WINDOWS Clients => lmn-doc/source/clients/windows/windows.rst | _-label -> ({31} follow_me2finish-install)
+**{30} WINDOWS Clients => lmn-doc/source/clients/windows/windows.rst | _-label -> ({31} follow_me2finish-install)**
 
 **{31} Installations Ende => lmn-doc/source/getting-started/finish-install.rst |**
 
