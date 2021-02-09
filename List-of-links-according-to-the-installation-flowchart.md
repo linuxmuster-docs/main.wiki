@@ -43,7 +43,7 @@ documentation page => rst file
 >  * ----> {5} follow_me2hd-resize
 >  * ----> {10a} follow_me2network_a
 
-> {4} --> Install from scratch => lmn-doc/source/getting-started/installoptions/install-on scratch/index.rst
+**{4} --> Install from scratch => lmn-doc/source/getting-started/installoptions/install-on scratch/index.rst**
 > * _install-from-scratch-label -> ???
 
 ## Part 2 of the installation
