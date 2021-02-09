@@ -31,7 +31,7 @@ documentation page => rst file
 * _install-kvm-label ---> next
 
 **---> Import der lmn-KVM-VMs => lmn-doc/source/getting-started/installoptions/install-on-kvm/import-kvm-vms.rst**
-* _import-lmn-vm-in-kvm-label ----> splitting
+>* _import-lmn-vm-in-kvm-label ----> splitting
 >  * ----> {5} follow_me2hd-resize
 >  * ----> {10a} follow_me2network_a
 
@@ -39,7 +39,7 @@ documentation page => rst file
 * _install-xcp-ng-label ---> next
 
 **---> Import lmn-XCP-ng-VMs => lmn-doc/source/getting-started/import-xcp-ng-vms.rst**
-* _import-xcp-ng-vms-label ----> splitting
+>* _import-xcp-ng-vms-label ----> splitting
 >  * ----> {5} follow_me2hd-resize
 >  * ----> {10a} follow_me2network_a
 
