@@ -14,15 +14,15 @@ documentation page => rst file | Document label -> next target (follow_me2... in
 
 **{1} --> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst | _install-proxmox-label ---> next**
 
-**---> Import der lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-vms.rst | _import-lmn-vm-in-proxmox-label -> splitting ({5} follow_me2hd-resize, {10a} follow_me2network_a)**
+**---> Import lmn-Proxmox-VMs => lmn-doc/source/getting-started/installoptions/install-on-proxmox/import-proxmox-vms.rst | _import-proxmox-vms-label -> splitting ({5} follow_me2hd-resize, {10a} follow_me2network_a)**
 
-> {2} --> XCP-ng => lmn-doc/source/getting-started/installoptions/install-on-xcp-ng/index.rst | _install-xcp-ng-label ---> next
+**{2} --> KVM => lmn-doc/source/getting-started/installoptions/install-on-kvm/index.rst | _install-kvm-label ---> next**
 
-> ---> Import der lmn-XCP-ng-VMs => lmn-doc/source/getting-started/import-vms.rst | _import-lmn-vm-in-xcp-ng-label -> splitting ({5} follow_me2hd-resize, {10a} follow_me2network_a)
+**---> Import der lmn-KVM-VMs => lmn-doc/source/getting-started/installoptions/install-on-kvm/import-kvm-vms.rst | _import-lmn-vm-in-kvm-label -> splitting ({5} follow_me2hd-resize, {10a} follow_me2network_a)**
 
-> {3} --> KVM => lmn-doc/source/getting-started/installoptions/install-on-kvm/index.rst | _install-kvm-label ---> next
+**{3} --> XCP-ng => lmn-doc/source/getting-started/installoptions/install-on-xcp-ng/index.rst | _install-xcp-ng-label ---> next**
 
-> ---> Import der lmn-KVM-VMs => lmn-doc/source/getting-started/installoptions/install-on-kvm/import-vms.rst | _import-lmn-vm-in-kvm-label -> splitting ({5} follow_me2hd-resize, {10a} follow_me2network_a)
+**---> Import lmn-XCP-ng-VMs => lmn-doc/source/getting-started/import-xcp-ng-vms.rst | _import-xcp-ng-vms-label -> splitting ({5} follow_me2hd-resize, {10a} follow_me2network_a)**
 
 > {4} --> Install from scratch => lmn-doc/source/getting-started/installoptions/install-on scratch/index.rst | _install-from-scratch-label -> ???
 
