@@ -15,8 +15,8 @@ documentation page => rst file
 **-> Server-Installation => lmn-doc/source/getting-started/installoptions/index.rst**
 * _getting-started-label --> splitting
   * --> {1} follow_me2proxmox
-  * --> {2} follow_me2kvmx
-  * --> {3} follow_me2cp-ng
+  * --> {2} follow_me2kvm
+  * --> {3} follow_me2xcp-ng
   * --> {4} follow_me2scratch
 
 **{1} --> PROXMOX => lmn-doc/source/getting-started/installoptions/install-on-proxmox/index.rst**
